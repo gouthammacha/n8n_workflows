@@ -1,0 +1,56 @@
+{
+  "name": "My workflow",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -128,
+        -32
+      ],
+      "id": "b4bb685b-64dd-4b4e-9ddf-d3fa81dececb",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "mode": "raw",
+        "jsonOutput": "{\n  \"name\": \"Goutham\",\n  \"value\": \"Hello\"\n}\n",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        128,
+        0
+      ],
+      "id": "3f6f72d1-7fb6-41bf-a2dd-f3a0375687a8",
+      "name": "Edit Fields"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "7063fca7-17db-4511-989b-93166f018b9b",
+  "meta": {
+    "instanceId": "78692f0612a7166d08e7482c49a1a0987eebeda5690b321b9a7640f005f77eca"
+  },
+  "id": "cZuu9Luf1o4LjYUb",
+  "tags": []
+}
